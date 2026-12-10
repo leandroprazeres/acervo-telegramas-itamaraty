@@ -17,6 +17,13 @@ function stats(){
  const div=text('div','','stat');
  div.append(text('strong',nf.format(docs.length)),text('span','Telegramas no acervo'));
  el('stats').append(div);
+ const total=nf.format(data.ideas.length);
+ const label=data.ideas.length===1?'sugestão de pauta':'sugestões de pauta';
+ const ideasLink=url('', '#pautas');
+ ideasLink.className='stat stat-link';
+ ideasLink.append(text('strong',total),text('span',label));
+ el('stats').append(ideasLink);
+ el('pautas-nav').textContent='Pautas ('+total+')';
 }
 let activePDF;
 let pdfBlob;
@@ -136,4 +143,5 @@ if(!data.ideas.length)el('ideas').append(text('p','Nenhuma sugestão de pauta fo
 for(const line of data.method)el('method').append(text('p',line));
 stats();
 filter();
+if(location.hash==='#pautas')el('pautas').scrollIntoView();
 

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Telegramas do Itamaraty</title>
 <link rel="stylesheet" href="style.css">
-<header><div class="wrap"><a href="#acervo" class="brand">Telegramas do Itamaraty</a><nav aria-label="Seções"><a href="#acervo">Pesquisa</a><a href="#pautas">Pautas</a><a href="#metodo">Metodologia</a></nav></div></header>
+<header><div class="wrap"><a href="#acervo" class="brand">Telegramas do Itamaraty</a><nav aria-label="Seções"><a href="#acervo">Pesquisa</a><a href="#pautas" id="pautas-nav">Pautas</a><a href="#metodo">Metodologia</a></nav></div></header>
 <main class="wrap"><section id="acervo"><h1>Telegramas do Itamaraty</h1><p class="intro">Pesquise o conteúdo dos telegramas diplomáticos divulgados pelo Ministério das Relações Exteriores via LAI.</p><div class="stats" id="stats"></div><form id="filters"><label class="term">Termo, número do telegrama ou LAI<input id="q" type="search" placeholder="Buscar nos telegramas" autocomplete="off"></label><label>Ordenar por<select id="sort"><option value="published-desc">Publicação via LAI · mais recente</option><option value="published-asc">Publicação via LAI · mais antiga</option><option value="produced-desc">Produção · mais recente</option><option value="produced-asc">Produção · mais antiga</option></select></label></form><div id="matching" aria-live="polite"></div><div id="results"></div><button id="more" hidden>Carregar mais</button></section>
 <section id="pautas"><h2>Sugestões de reportagem</h2><p>Propostas baseadas nos documentos e na cobertura consultada. Confira as fontes e faça a apuração antes de publicar.</p><div id="ideas"></div></section>
 <section id="metodo"><h2>Como o acervo foi montado</h2><div id="method"></div><p>Os PDFs preservam o arquivo de origem. As transcrições por página permitem encontrar os termos no documento. O OCR pode conter erros e o original é a referência da citação.</p></section></main>
@@ -12,3 +12,4 @@
  <p class="pdf-fallback"><a id="pdf-original" target="_blank" rel="noopener">Abrir PDF em outra aba</a></p>
 </dialog>
 <script src="carregar-catalogo.js" defer></script></html>
+
